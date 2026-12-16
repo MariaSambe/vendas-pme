@@ -2,7 +2,7 @@
 
 Turn a messy sales spreadsheet into a clean monthly report — automatically.
 
-**Live demo:** https://vendaspme-ey6wuks7.manus.space
+**Live demo:** https://vendaspme.pages.dev
 
 ## O que faz
 
